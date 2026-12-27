@@ -170,7 +170,7 @@ h2{
 
 .description{
   text-align: center;
-  font-size: clamp(50px, 4vw, 20px);
+  font-size: clamp(35px, 4vw, 20px);
   font-weight: 600;
   color: #f4ecec;
   text-shadow: 2px 4px rgba(50, 50, 70, 0.5);
