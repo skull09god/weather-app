@@ -27,6 +27,7 @@ export default function WeatherCard({ weatherData }) {
     <>
       {weatherData && (
         <>
+        
           <h2 className="city">{weatherData.name}</h2>
           <div className="date">
             {new Date(weatherData.dt * 1000).toLocaleDateString(
