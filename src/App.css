@@ -174,5 +174,7 @@ h2{
   font-weight: 600;
   color: #f4ecec;
   text-shadow: 2px 4px rgba(50, 50, 70, 0.5);
+  white-space: nowrap;
+  
 
 }
