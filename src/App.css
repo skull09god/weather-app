@@ -121,53 +121,41 @@ h2{
 
 
 .weather-details {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
   width: 100%;
 }
 
-.temperature, .wind-speed {
+.temperature, .wind-speed{
   position: relative;
   display: flex;
   justify-content: center;
   align-items: center;
+  gap: 49px;
   flex-direction: column;
-  width: 100%;
-  min-width: 0;
-  margin: 0;
-  padding: 30px 12px;
-  gap: 12px;
+  width: fit-content;
+  max-width: 90%;
+  margin: 20px auto;
+  padding: clamp(20px, 5vw, 40px) clamp(24px, 6vw, 40px);
+  
   background-color: rgba(255, 255, 255, 0.2);
   border-radius: 16px;
+  
   color: #fff;
-  font-size: clamp(32px, 6vw, 60px);
+  font-size: clamp(42px, 12vw, 80px);
   font-weight: 900;
   white-space: nowrap;
-}
-.wind-speed {
-  display: grid;
-  grid-template-columns: auto auto;
-  justify-content: center;
-  align-items: baseline;
-  column-gap: 6px;
-}
-
-.wind-speed .unit {
-  position: static;
-  font-size: 20px;
-}
-
-.wind-speed .label {
-  grid-column: 1 / -1;
+  text-shadow: 3px 6px rgba(50, 50, 70, 0.5);
 }
 .wind-speed .value {
   font-size: clamp(36px, 10vw, 64px);
   font-weight: 900;
   line-height: 1.1;
+  white-space: nowrap;
   text-shadow: 3px 6px rgba(50, 50, 70, 0.5);
 }
-.temperature .temp-unit{
+.temperature .temp-unit, .wind-speed .unit {
   position: absolute;
   top: 10px;
   right: 10px;
@@ -178,7 +166,7 @@ h2{
   text-shadow: 2px 4px rgba(50, 50, 70, 0.5);
   white-space: nowrap;
 }
-.temperature .label{
+.temperature .label, .wind-speed .label {
   margin-top: 6px;
   font-size: clamp(12px, 3vw, 15px);
   font-weight: 600;
@@ -187,7 +175,7 @@ h2{
 
 .description{
   text-align: center;
-  font-size: clamp(20px, 4vw, 50px);
+  font-size: clamp(50px, 4vw, 20px);
   font-weight: 600;
   color: #f4ecec;
   text-shadow: 2px 4px rgba(50, 50, 70, 0.5);
