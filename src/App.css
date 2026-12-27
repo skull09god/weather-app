@@ -1,0 +1,178 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+
+  font:20px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Default warm background */
+.app {
+  background-image: url(./assets/warm.jpg);
+  background-size: cover;         
+  background-position: center;    
+  background-repeat: no-repeat;
+  min-height: 100svh;
+  transition: background-image 0.4s ease;
+  
+}
+
+
+.app.snow {
+  background-image: url(./assets/snow.jpg);
+
+}
+.app.cloudy {
+  background-image: url(./assets/cloudy.jpg);
+}
+
+.app.rain {
+  background-image: url(./assets/rain.jpg);
+}
+.app.mist {
+  background-image: url(./assets/mist.jpg);
+}
+
+
+.main {
+  min-height: 100svh;
+  background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.65));
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Responsive container for mobile & desktop */
+.searchbox {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Style inputs and buttons inside .searchbox for touch screens */
+.searchbox input {
+  width: 100%;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px; /* Prevents iOS Safari from auto-zooming on focus */
+  outline: none;
+}
+
+.searchbox button {
+  padding: 12px 20px;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #222222;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.status, .error {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  border-radius: 8px;
+}
+
+h2{
+  color: #ebd7d7;
+  text-shadow: 1px 1px 2px #000000;
+  text-align: center ;
+  text-transform: capitalize;
+  font-size: 50px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #f6f0f0;
+}
+
+.date{
+  text-decoration: dotted;
+  align-items: stretch;
+  color: #f6f0f0;
+  flex-direction: column;
+  font-size: 30px;
+  font-weight: 500;
+}
+
+
+.weather-details {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  width: 100%;
+}
+
+.temperature, .wind-speed{
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 49px;
+  flex-direction: column;
+  width: fit-content;
+  max-width: 90%;
+  margin: 20px auto;
+  padding: clamp(20px, 5vw, 40px) clamp(24px, 6vw, 40px);
+  
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  
+  color: #fff;
+  font-size: clamp(42px, 12vw, 80px);
+  font-weight: 900;
+  white-space: nowrap;
+  text-shadow: 3px 6px rgba(50, 50, 70, 0.5);
+}
+.wind-speed .value {
+  font-size: clamp(36px, 10vw, 64px);
+  font-weight: 900;
+  line-height: 1.1;
+  text-shadow: 3px 6px rgba(50, 50, 70, 0.5);
+}
+.temperature .temp-unit, .wind-speed .unit {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #fff;
+  text-shadow: 2px 4px rgba(50, 50, 70, 0.5);
+}
+.temperature .label, .wind-speed .label {
+  margin-top: 6px;
+  font-size: clamp(12px, 3vw, 15px);
+  font-weight: 600;
+  opacity: 0.9;
+}
+
+.description{
+  text-align: center;
+  font-size: clamp(50px, 4vw, 20px);
+  font-weight: 600;
+  color: #f4ecec;
+  text-shadow: 2px 4px rgba(50, 50, 70, 0.5);
+
+}
